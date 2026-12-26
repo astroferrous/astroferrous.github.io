@@ -60,7 +60,6 @@ h3 a { text-decoration: none; } h3 a:hover { text-decoration: underline; }
 .feature p { margin-top: 12px; font-size: 23px; }
 .feature .by { font-size: 20px; }
 .feature .links { font-size: 20px; }
-#pk[data-open=yes] { font-weight: 700; }
 .wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 28px; align-items: center; }
 .wide .pic img { aspect-ratio: 2 / 1; }
 .wide h3 { font-size: 38px; }
